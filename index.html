@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aquafina Task</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #0033a0;
+    }
+
+    header {
+      background-color: #0046be;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+    }
+    header img {
+      height: 78px;
+      mask-size: cover;
+      max-width: 200px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+
+    }
+    header a {
+      margin-left: 140px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: url("https://www.aquafina.com/images/home/aqf-core-background.png") no-repeat;
+      background-position: bottom;
+      background-size: cover;
+      height: 700px;
+      padding: 4rem;
+    }
+
+    #bottom {
+      text-align: center;
+      padding: 1rem;
+      background-color: #f1f1f1;
+      margin-top: 2rem;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 4rem;
+    }
+
+    .footer {
+      background: #fff;
+      color: #0033a0;
+      padding: 3rem 2rem;
+      font-size: 0.9rem;
+      text-align: left;
+      
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 6rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .footer-links div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    
+    .footer a {
+      color: #0033a0;
+      text-decoration: none;
+
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-social {
+      margin: 1rem 0;
+    }
+
+    .footer-social img {
+      width: 24px;
+      height: 24px;
+      margin: 0 0.5rem;
+    }
+
+    .footer-logo img {
+      width: 130px;
+      margin-top: 1rem;
+      height: auto;
+    }
+
+    .footer-copy {
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    .hero-left img {
+      width: 656px;
+      height: 656px;
+      margin-left: -60px;
+      margin-bottom: auto;
+      margin-top: 50px;
+
+    }
+    .hero-right {
+      text-align: center;
+    }
+
+    .hero-right img {
+      margin: 1rem;
+      display: block;
+      margin-left: auto;
+      margin-right: -25px;
+      height: 175px;
+      width: 550px;  
+      margin-top: -120px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .buttons button {
+      border: 2px solid #0033a0;
+      background: transparent;
+      color: #0033a0;
+      padding: 0.7rem 1.5rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .buttons button:hover {
+      background: #0033a0;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="images/logo1.png" alt="Aquafina Logo">
+    <nav>
+      <ul>
+        <li><a href="#">Our Products</a></li>|
+        <li><a href="#">Product Locator</a></li>|
+        <li><a href="#">Drink Up</a></li>|
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <img src="images/hero.png" alt="Aquafina Bottles">
+    </div>
+    <div class="hero-right">
+      <img src="images/aquafina.png" alt="Aquafina Logo">
+      <div class="buttons">
+        <button>Our Products</button>
+        <button>Product Locator</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="bottom">
+    <p>Task Completed :)</p>
+  </div>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-links">
+    <div>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Our Products</a>
+      <a href="#">Product Locator</a>
+      <a href="#">Drink Up</a>
+    </div>
+
+    <div>
+      <a href="#">I want to serve Aquafina</a>
+      <a href="#">PepsiCo</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <div>
+      <a href="#">Contact Us</a>
+      <a href="#">Help/FAQ</a>
+      <a href="#">About Our Ads</a>
+      <a href="#">Accessibility Statement</a>
+    </div>
+
+    
+    </div>
+      <div class="footer-social">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+    </div>
+
+    <div class="footer-logo">
+      <img src="images/aguafiina logo.png" alt="Aquafina logo">
+    </div>
+></footer>
+
+</body>
+</html>
